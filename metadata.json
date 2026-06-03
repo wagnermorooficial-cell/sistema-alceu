@@ -1,0 +1,10 @@
+{
+  "name": "ImobiGest PRO",
+  "description": "Sistema completo de agenciamento de imóveis, gestão de clientes CRM, livro caixa digital, contas a pagar/receber, fechamento de caixa, gestão de fornecedores e notificações automáticas.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
